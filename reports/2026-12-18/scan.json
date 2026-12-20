@@ -1,9 +1,9 @@
 {
  "meta": {
-  "run_at_utc": "2026-12-19T16:12:32+00:00",
-  "run_at_seoul": "2026-12-20 01:12 KST",
+  "run_at_utc": "2026-12-20T16:26:22+00:00",
+  "run_at_seoul": "2026-12-21 01:26 KST",
   "market_date": "2026-12-18",
-  "data_age_days": 1,
+  "data_age_days": 2,
   "freshness": "current",
   "is_current_session": true,
   "expected_latest_session": "2026-12-18",
