@@ -1,9 +1,9 @@
 {
  "meta": {
-  "run_at_utc": "2026-12-25T18:00:05+00:00",
-  "run_at_seoul": "2026-12-26 03:00 KST",
+  "run_at_utc": "2026-12-26T17:05:29+00:00",
+  "run_at_seoul": "2026-12-27 02:05 KST",
   "market_date": "2026-12-23",
-  "data_age_days": 2,
+  "data_age_days": 3,
   "freshness": "stale",
   "is_current_session": false,
   "expected_latest_session": "2026-12-25",
@@ -21,7 +21,7 @@
    "commit_date_utc": "2026-12-23T19:22:32Z",
    "listing": "tree-api"
   },
-  "historical_expectancy_r": -0.027,
+  "historical_expectancy_r": -0.028,
   "probability_status": "calibrated_historical_rates",
   "disclaimer": "Educational technical analysis generated automatically from public OHLC data. Setup scores are heuristic rankings, not probabilities. Not investment advice.",
   "scoring_rules": [
@@ -138,7 +138,7 @@
   ]
  },
  "warnings": [
-  "⚠️ **STALE — पुरानो डाटा:** **यो रिपोर्ट 2026-12-23 (बुधबार) को बन्द मूल्यमा आधारित हो, आज 2026-12-25 (शुक्रबार) को बजारको होइन।** अपेक्षित पछिल्लो सत्र 2026-12-25 (शुक्रबार) को डाटा स्रोतमा आएको छैन (2 सत्र छुटेको; त्यो दिन सार्वजनिक बिदा भए यो स्वाभाविक हो)।",
+  "⚠️ **STALE — पुरानो डाटा:** **यो रिपोर्ट 2026-12-23 (बुधबार) को बन्द मूल्यमा आधारित हो, आज 2026-12-26 (शनिबार) को बजारको होइन।** अपेक्षित पछिल्लो सत्र 2026-12-25 (शुक्रबार) को डाटा स्रोतमा आएको छैन (2 सत्र छुटेको; त्यो दिन सार्वजनिक बिदा भए यो स्वाभाविक हो)।",
   "स्रोत रिपोजिटरीको अन्तिम commit: 2026-12-23T19:22:32Z (UTC)",
   "2 स्टक विश्लेषण/डाउनलोड हुन सकेन (विवरण JSON मा)"
  ],
@@ -1342,13 +1342,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -1496,13 +1496,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -3258,13 +3258,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -3404,13 +3404,13 @@
     "R:R 0.44 < 1.5"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -3542,13 +3542,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -4332,13 +4332,13 @@
     "स्कोर 55 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -6563,13 +6563,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -7189,13 +7189,13 @@
     "स्कोर 55 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -8172,13 +8172,13 @@
     "स्कोर 45 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -8307,7 +8307,7 @@
    "eligible": true,
    "ineligible_reasons": [],
    "historical_rate": {
-    "n": 2967,
+    "n": 2974,
     "t1_hit_rate_pct": 43.5,
     "ci95": [
      41.7,
@@ -10724,7 +10724,7 @@
     "R:R 0.22 < 1.5"
    ],
    "historical_rate": {
-    "n": 2967,
+    "n": 2974,
     "t1_hit_rate_pct": 43.5,
     "ci95": [
      41.7,
@@ -12629,13 +12629,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -14142,13 +14142,13 @@
     "सक्रिय सेटअप छैन"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -14684,13 +14684,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -15304,13 +15304,13 @@
     "स्कोर 45 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -15584,13 +15584,13 @@
     "स्कोर 55 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -16096,7 +16096,7 @@
    "eligible": true,
    "ineligible_reasons": [],
    "historical_rate": {
-    "n": 2967,
+    "n": 2974,
     "t1_hit_rate_pct": 43.5,
     "ci95": [
      41.7,
@@ -16653,13 +16653,13 @@
     "स्कोर 45 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -16790,13 +16790,13 @@
     "स्कोर 45 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -17053,13 +17053,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -17194,13 +17194,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -17977,13 +17977,13 @@
     "R:R 1.21 < 1.5"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -18628,13 +18628,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -19784,13 +19784,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -19927,13 +19927,13 @@
     "स्कोर 55 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -20824,13 +20824,13 @@
     "R:R 0.86 < 1.5"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -21367,13 +21367,13 @@
     "R:R 0.41 < 1.5"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -22146,13 +22146,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -22721,13 +22721,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -23012,13 +23012,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -23745,7 +23745,7 @@
     "R:R 0.18 < 1.5"
    ],
    "historical_rate": {
-    "n": 2967,
+    "n": 2974,
     "t1_hit_rate_pct": 43.5,
     "ci95": [
      41.7,
@@ -24354,13 +24354,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -24629,13 +24629,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -25923,13 +25923,13 @@
     "R:R 0.19 < 1.5"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -26693,7 +26693,7 @@
     "R:R 0.64 < 1.5"
    ],
    "historical_rate": {
-    "n": 2967,
+    "n": 2974,
     "t1_hit_rate_pct": 43.5,
     "ci95": [
      41.7,
@@ -27090,13 +27090,13 @@
     "स्कोर 55 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -27479,13 +27479,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -28117,13 +28117,13 @@
     "स्कोर 55 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -28267,13 +28267,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -28652,7 +28652,7 @@
     "R:R 0.41 < 1.5"
    ],
    "historical_rate": {
-    "n": 2967,
+    "n": 2974,
     "t1_hit_rate_pct": 43.5,
     "ci95": [
      41.7,
@@ -31346,13 +31346,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -31733,13 +31733,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -32379,7 +32379,7 @@
     "R:R 1.13 < 1.5"
    ],
    "historical_rate": {
-    "n": 2967,
+    "n": 2974,
     "t1_hit_rate_pct": 43.5,
     "ci95": [
      41.7,
@@ -32519,13 +32519,13 @@
     "R:R 0.52 < 1.5"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -33219,13 +33219,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -33483,13 +33483,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -33626,13 +33626,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -34161,13 +34161,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -36474,13 +36474,13 @@
     "स्कोर 40 < 60"
    ],
    "historical_rate": {
-    "n": 1989,
+    "n": 1996,
     "t1_hit_rate_pct": 59.0,
     "ci95": [
      56.8,
      61.2
     ],
-    "expectancy_r": -0.188,
+    "expectancy_r": -0.19,
     "sufficient_sample": true
    }
   },
@@ -37644,13 +37644,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -38561,7 +38561,7 @@
     "R:R 0.55 < 1.5"
    ],
    "historical_rate": {
-    "n": 2967,
+    "n": 2974,
     "t1_hit_rate_pct": 43.5,
     "ci95": [
      41.7,
@@ -39219,13 +39219,13 @@
     "R:R 0.37 < 1.5"
    ],
    "historical_rate": {
-    "n": 3242,
+    "n": 3251,
     "t1_hit_rate_pct": 50.9,
     "ci95": [
      49.2,
      52.6
     ],
-    "expectancy_r": -0.162,
+    "expectancy_r": -0.163,
     "sufficient_sample": true
    }
   },
@@ -39636,13 +39636,13 @@
     "कम तरलता"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -40887,13 +40887,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
@@ -41547,13 +41547,13 @@
     "स्कोर 50 < 60"
    ],
    "historical_rate": {
-    "n": 3792,
+    "n": 3804,
     "t1_hit_rate_pct": 57.0,
     "ci95": [
      55.4,
      58.6
     ],
-    "expectancy_r": -0.218,
+    "expectancy_r": -0.219,
     "sufficient_sample": true
    }
   },
